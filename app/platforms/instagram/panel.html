@@ -1,0 +1,29 @@
+<div class="ig-panel">
+    <div class="ig-card">
+        <h2>Instagram caption</h2>
+        <p class="ig-sub">Describe the photo or idea, pick a vibe, and you'll get a ready-to-paste caption plus hashtags.</p>
+
+        <label class="ig-label" for="igIdea">What's the post about?</label>
+        <textarea id="igIdea" class="ig-input" rows="4" placeholder="e.g. Morning coffee on a balcony at sunrise..."></textarea>
+
+        <label class="ig-label" for="igVibe">Vibe</label>
+        <select id="igVibe" class="ig-input">
+            <option value="aesthetic">Aesthetic</option>
+            <option value="bold">Bold</option>
+            <option value="minimal">Minimal</option>
+            <option value="funny">Funny</option>
+        </select>
+
+        <button id="igGenerateBtn" class="ig-btn">Generate caption</button>
+        <p id="igStatus" class="ig-status" aria-live="polite"></p>
+    </div>
+
+    <div id="igResultCard" class="ig-card" hidden>
+        <h2>Result</h2>
+        <label class="ig-label">Caption</label>
+        <div id="igCaption" class="ig-output"></div>
+        <label class="ig-label" style="margin-top:14px;">Hashtags</label>
+        <div id="igHashtags" class="ig-output ig-output-hashtags"></div>
+        <button id="igCopyBtn" class="ig-btn-secondary" style="margin-top:14px;">Copy all</button>
+    </div>
+</div>
